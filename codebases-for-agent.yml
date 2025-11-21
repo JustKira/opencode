@@ -1,0 +1,44 @@
+codebases:
+  neverthrow:
+    path: /Volumes/mypixel/codebases/neverthrow
+    branch: master
+    repo: https://github.com/supermacro/neverthrow
+    special_instruction: "Before searching through the codebase, check the README.md file to see if you can answer the question based on the documentation. If you can, then answer the question based on the documentation. If you cannot, then search through the codebase."
+  convex.js:
+    path: /Volumes/mypixel/codebases/convex.js
+    repo: https://github.com/get-convex/convex-js
+    branch: main
+    special_instruction:
+      - "Before searching through the codebase, check the README.md file to see if you can answer the question based on the documentation. If you can, then answer the question based on the documentation. If you cannot, then search through the codebase."
+      - "Note this is Example repo on How to Build custom Components for Convex Avoid cloning Try to understand project structure and impementation Only"
+  convex-helpers:
+    path: /Volumes/mypixel/codebases/convex-helpers
+    repo: https://github.com/get-convex/convex-helpers
+    branch: main
+    special_instruction:
+      - "Before searching through the codebase, check the README.md file to see if you can answer the question based on the documentation. If you can, then answer the question based on the documentation. If you cannot, then search through the codebase."
+  convex-component-template:
+    path: /Volumes/mypixel/codebases/convex-component-templates
+    repo: https://github.com/SamHoque/convex-component-template
+    branch: main
+    special_instruction:
+      - "Before searching through the codebase, check the README.md file to see if you can answer the question based on the documentation. If you can, then answer the question based on the documentation. If you cannot, then search through the codebase."
+      - "Take look first at the example/convex/ folder to understand backend and server apis of convex components"
+  convex-better-auth:
+    path: /Volumes/mypixel/codebases/convex-better-auth
+    repo: https://github.com/get-convex/better-auth
+    branch: main
+    special_instruction:
+      - "Before searching through the full codebase, take look at /docs/content/docs/framework-guides/*.mdx First"
+      - "If asked information Related to Local install or Full control take Look at /docs/content/docs/features/*.mdx First"
+      - "If you could not find the information you are looking for, then search through the full codebase. Staring from /docs/content/docs/ First"
+  tanstack-router:
+    path: /Volumes/mypixel/codebases/tanstack-router
+    repo: https://github.com/TanStack/router
+    branch: main
+    special_instruction:
+      - "Ignore README.md and Take look at AGENTS.md file First"
+  phaser.js:
+    path: /Volumes/mypixel/codebases/phaser.js
+    repo: https://github.com/phaserjs/phaser
+    branch: master
